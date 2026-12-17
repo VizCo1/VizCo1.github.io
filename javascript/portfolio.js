@@ -9,7 +9,7 @@ const projectButtons = document.querySelectorAll(".project-video-button");
 const sites = [
   "https://www.youtube.com/embed/pI0eMq4N73c",
   "https://www.youtube.com/embed/f-kWO7OtMa8",
-  "https://www.youtube.com/embed/nTrc28mSZmc",
+  "https://www.youtube.com/embed/neDaHGjeFfY",
   "https://www.youtube.com/embed/827fYIgjJ-8",
   "https://www.youtube.com/embed/Mb-mD0S6K94"]
 
@@ -17,7 +17,7 @@ for (let i = 0; i < projectButtons.length; i++) {
   let button = projectButtons[i];
   button.onclick = function() { prepareVideoPopup(sites[i]) };
 }
-  
+
 let canShowVideo = false;
 
 videoPopupCloseButton.onclick = function() { hideVideoPopup(); };
